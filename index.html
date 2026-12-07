@@ -1,0 +1,23 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DMS Robotics SIG</title>
+<p><a href="https://calendar.dallasmakerspace.org">Dallas Makerspace calendar</a></p>
+<script>
+  const fallback = "https://calendar.dallasmakerspace.org";
+
+  // Paste each event link between the quotes once it's posted.
+  const events = {
+    "2026-12-13": "",
+    "2027-01-10": "",
+    "2027-02-14": "",
+    "2027-03-14": "",
+    "2027-04-11": "",
+    "2027-05-09": "",
+    "2027-06-13": "",
+  };
+
+  const today = new Date().toLocaleDateString("en-CA"); // YYYY-MM-DD
+  const next = Object.keys(events).find(date => date >= today);
+  location.replace(events[next] || fallback);
+</script>
